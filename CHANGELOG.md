@@ -1,10 +1,11 @@
 # Histórico de versões
 
-## Tradutor PT-BR v1.0 — primeira versão
+## DQM3 PT-BR — Tradutor v1.0
 
-- Primeira versão do tradutor comunitário para PC/Steam.
-- Distribuição em um ZIP simples com o arquivo de localização modificado, instruções rápidas e checksum SHA-256.
-- Instalação manual pela substituição de um único arquivo de localização, com backup original feito pelo usuário e restauração pela cópia de segurança.
-- Idioma obrigatório ao iniciar um jogo novo: **Espanhol (Español)**.
-- Compatibilidade preparada para a versão de PC testada pelo responsável do projeto.
-- Aviso público reforçado: projeto gratuito, independente e não oficial; o pacote contém somente um arquivo de dados de localização modificado e exige uma cópia do jogo adquirida separadamente.
+- Primeira versão pública do instalador e gerenciador para Windows x64.
+- Gerenciador gráfico para instalar a tradução e restaurar os arquivos originais Steam.
+- Detecção automática da instalação Steam compatível.
+- Backup externo dos arquivos originais em Documentos, com validação de integridade.
+- Indicador de progresso, registro da operação e mensagens explícitas de sucesso/falha.
+- Aviso de projeto comunitário, independente e não oficial, com reconhecimento dos direitos dos titulares do jogo.
+- Idioma necessário para carregar a tradução ao iniciar um jogo novo: **Espanhol (Español)**.

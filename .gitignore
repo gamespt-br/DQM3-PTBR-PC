@@ -10,6 +10,13 @@
 *.dat
 *.bin
 
+# Instaladores e artefatos de compilação — publicar em GitHub Releases, não no código-fonte
+*.msi
+*.wixpdb
+artifacts/
+.build/
+build-logs/
+
 # Pacotes, backups e arquivos temporários
 *.zip
 *.7z
