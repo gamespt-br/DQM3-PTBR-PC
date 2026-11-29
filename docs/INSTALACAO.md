@@ -1,44 +1,58 @@
-# Instalação — Tradutor PT-BR v1.0
+# Instalação e restauração — DQM3 PT-BR v1.0
 
-> **Aviso importante:** este é um projeto comunitário, gratuito, independente e não oficial. Não é afiliado, patrocinado, aprovado ou endossado pela Square Enix. Não se apresenta como tradução oficial ou licenciada.
->
-> O pacote contém somente **um arquivo de dados de localização do jogo**, modificado para incorporar os textos em português brasileiro. Não inclui o jogo completo, executáveis nem a estrutura completa da instalação. É necessário possuir uma cópia do jogo para PC/Steam.
->
-> O arquivo modificado deriva de um recurso original do jogo. A gratuidade e o escopo limitado do pacote não significam, por si só, autorização dos titulares nem eliminam eventuais questões de direitos autorais. Os direitos sobre o jogo e seus elementos originais permanecem com seus respectivos titulares.
+## Requisitos
 
-## Conteúdo do ZIP
+- Windows 64 bits.
+- Uma cópia legítima de DRAGON QUEST MONSTERS: The Dark Prince para PC/Steam.
+- Conexão com a Steam e instalação do jogo em uma biblioteca local.
 
-O arquivo `DQM3_PTBR_Tradutor_v1.0.zip` contém três itens:
-- o arquivo de dados de localização modificado;
-- `LEIA-ME.txt`, com instruções rápidas;
-- `SHA256SUMS.txt`, para conferência da integridade do arquivo.
+O usuário final não precisa instalar Python, .NET, WiX ou bibliotecas de desenvolvimento. Esses componentes não são pré-requisitos para executar o MSI distribuído.
 
-## Instalar
+## Instalar o gerenciador
 
-1. Extraia o ZIP para uma pasta do Windows.
-2. Feche o jogo.
-3. Abra a pasta de instalação do jogo pela Steam e entre em `DQMonsters3_Data\\StreamingAssets\\AB`.
-4. Localize o arquivo original com o mesmo nome do arquivo que veio no ZIP.
-5. Faça uma cópia do original e guarde-a em outro local seguro. Não pule esta etapa.
-6. Copie o arquivo de localização traduzido para a pasta `AB` e confirme a substituição do arquivo existente.
+1. Baixe `DQM3_PTBR_Tradutor_v1.0.msi` na página [Releases](https://github.com/gamespt-br/DQM3-PTBR-PC/releases).
+2. (Recomendado) Confira o hash SHA-256 usando o arquivo `DQM3_PTBR_Tradutor_v1.0_SHA256.txt` disponibilizado com o MSI.
+3. Execute o MSI e leia o aviso de projeto comunitário, independência e direitos autorais.
+4. Conclua o assistente do Windows Installer.
+5. Na tela final, mantenha selecionada a opção para abrir o gerenciador DQM3 PT-BR.
 
-## Idioma obrigatório
+O MSI instala o gerenciador em Arquivos de Programas e cria um atalho no Menu Iniciar. A instalação do gerenciador, por si só, ainda não modifica os arquivos do jogo.
 
-Ao iniciar um **jogo novo**, o jogo pede que você escolha um idioma. Selecione **Espanhol (Español)**. A tradução PT-BR depende dessa opção para funcionar corretamente.
-
-## Restaurar a instalação original
+## Instalar a tradução
 
 1. Feche o jogo.
-2. Localize a cópia de segurança que você criou antes da instalação.
-3. Copie o arquivo original de volta para `DQMonsters3_Data\\StreamingAssets\\AB`.
-4. Confirme a substituição do arquivo traduzido.
+2. Abra **DQM3 PT-BR — Gerenciador** pelo Menu Iniciar (ou pela opção de abertura no final do MSI).
+3. Clique em **Instalar tradução PT-BR**.
+4. O gerenciador localiza a instalação Steam, verifica a compatibilidade e cria ou valida o backup dos arquivos originais.
+5. Aguarde o progresso e a mensagem de conclusão. Não feche o gerenciador nem desligue o computador durante a operação.
+6. Ao iniciar um **jogo novo**, selecione **Espanhol (Español)** na tela de idioma. Essa seleção é necessária para a tradução funcionar.
 
-## Importante
+O backup original é guardado em `Documentos\\DQM3_PTBR_Backups`, usando a pasta Documentos configurada no Windows para a conta atual (inclusive quando ela é redirecionada para o OneDrive). O caminho pode variar de computador para computador.
 
-- Não apague o backup original enquanto puder precisar restaurar o jogo.
-- Esta é a primeira versão do tradutor (**v1.0**). Uma atualização futura do jogo pode exigir uma nova versão.
-- A versão foi preparada para a versão de PC testada pelo responsável do projeto. Não use o arquivo em versões diferentes sem antes conferir a compatibilidade.
+## Desinstalar somente a tradução e restaurar o jogo original
 
-## Créditos e independência
+1. Feche o jogo.
+2. Abra o gerenciador DQM3 PT-BR.
+3. Clique em **Desinstalar tradução (Restaurar arquivos originais Steam)**.
+4. Confirme a operação.
+5. Aguarde a validação do backup, a restauração dos arquivos originais e a conferência final dos hashes.
+6. Só considere a restauração concluída quando o gerenciador informar sucesso.
 
-DRAGON QUEST MONSTERS: The Dark Prince, seus nomes, personagens, marcas e demais elementos originais pertencem aos respectivos titulares. Eles são mencionados apenas para identificar o jogo compatível. Este projeto é uma iniciativa de fãs, sem associação oficial com a Square Enix. Não reivindicamos propriedade sobre o jogo ou seus elementos originais.
+Essa operação remove a tradução do jogo, mas mantém o gerenciador instalado. Os backups pessoais são preservados.
+
+## Desinstalar o gerenciador
+
+Depois de restaurar os arquivos originais do jogo, abra **Configurações do Windows → Aplicativos → Aplicativos instalados**, localize **DQM3 PT-BR — Tradutor v1.0** e selecione **Desinstalar**.
+
+**Importante:** remover o gerenciador pelo Windows não é a mesma coisa que remover a tradução. Se a tradução ainda estiver aplicada, abra o gerenciador e use primeiro **Desinstalar tradução**. Não apague a pasta `Documentos\\DQM3_PTBR_Backups` até confirmar que a restauração foi concluída e que não precisa mais dos backups.
+
+## Problemas comuns
+
+- **O gerenciador não encontra o jogo:** confirme que a Steam está instalada, que o jogo está instalado pela Steam e que não há várias instalações compatíveis em bibliotecas diferentes. Se o gerenciador detectar ambiguidade ou versão não suportada, ele interrompe a operação para evitar alterar a instalação errada.
+- **A instalação/restauração informa que o jogo está em execução:** feche o jogo e tente novamente.
+- **A tradução não aparece:** confirme que, ao iniciar um jogo novo, foi escolhido **Espanhol (Español)**.
+- **A restauração não concluiu:** não apague os backups. Guarde o registro da operação e procure ajuda na área de Issues do repositório.
+
+## Aviso de direitos e independência
+
+O tradutor é um projeto comunitário, gratuito, independente e não oficial. Não é afiliado, patrocinado, aprovado ou endossado pela Square Enix e não possui autorização ou licença oficial para a tradução ou distribuição de recursos de localização modificados. O MSI não inclui o jogo completo. Os direitos autorais, marcas e demais direitos sobre o jogo e seus elementos originais permanecem com a Square Enix e/ou os respectivos titulares e licenciantes. A gratuidade e este aviso não significam, por si só, autorização dos titulares nem eliminam eventuais questões de direitos autorais.
